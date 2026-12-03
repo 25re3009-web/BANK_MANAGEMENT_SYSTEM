@@ -1,0 +1,23 @@
+# Compiled executable files
+*.exe
+*.out
+*.o
+*.obj
+
+# Application-generated account data
+bank.txt
+
+# IDE and editor files
+.vscode/
+.idea/
+*.code-workspace
+
+# Debug and log files
+*.pdb
+*.ilk
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini

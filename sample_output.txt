@@ -1,0 +1,33 @@
+BANK MANAGEMENT SYSTEM - SAMPLE OUTPUT
+
+Welcome to the Bank Management Application!
+
+========================================
+         BANK MANAGEMENT SYSTEM
+========================================
+1. Create Account
+2. Display All Accounts
+3. Deposit Money
+4. Withdraw Money
+5. Check Balance
+6. Exit
+========================================
+Enter your choice: 1
+Enter account number: 1001
+Enter customer name: Rahul Sharma
+Enter opening balance (Rs.): 5000
+Account created and saved successfully.
+
+Enter your choice: 3
+Enter account number: 1001
+Enter deposit amount (Rs.): 1500
+Deposit successful. Updated balance: Rs. 6500.00
+
+Enter your choice: 5
+Enter account number: 1001
+Available balance: Rs. 6500.00
+
+Enter your choice: 6
+Thank you for using the application!
+
+Note: This is illustrative sample output. Exact console formatting may vary.
